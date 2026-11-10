@@ -1,6 +1,8 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { lastModified, repoLastCommitDate } from '../lib/dates';
+import { TOOLS } from '../data/tools/index';
+import { readFileSync } from 'node:fs';
 
 /**
  * lastmod policy: the last git commit touching the page's source file(s),
@@ -9,6 +11,9 @@ import { lastModified, repoLastCommitDate } from '../lib/dates';
  *
  * Every <loc> ends with a trailing slash, matching the canonical each page emits.
  */
+/** ES tool pages exist only for parts whose JSON has an "es" doc. */
+const hasEs = (slug: string) => !!JSON.parse(readFileSync(`src/data/tools/${slug}.json`, 'utf8')).es;
+
 export const GET: APIRoute = async () => {
   const site = 'https://healthcarepestreference.org';
 
@@ -26,7 +31,11 @@ export const GET: APIRoute = async () => {
     { url: '/about/', priority: '0.7', changefreq: 'yearly', sources: ['src/pages/about.astro'] },
     { url: '/methodology/', priority: '0.7', changefreq: 'yearly', sources: ['src/pages/methodology.astro'] },
     { url: '/consulting/', priority: '0.5', changefreq: 'yearly', sources: ['src/pages/consulting.astro'] },
-    { url: '/register/', priority: '0.5', changefreq: 'yearly', sources: ['src/pages/register.astro'] }
+    { url: '/register/', priority: '0.5', changefreq: 'yearly', sources: ['src/pages/register.astro'] },
+    { url: '/tools/', priority: '0.7', changefreq: 'monthly', sources: ['src/components/tools/ToolsHub.astro', 'src/data/tools/kit.json'] },
+    ...TOOLS.map((t) => ({ url: `/tools/${t.slug}/`, priority: '0.6', changefreq: 'monthly', sources: [`src/data/tools/${t.slug}.json`] })),
+    ...(TOOLS.some((t) => hasEs(t.slug)) ? [{ url: '/es/tools/', priority: '0.5', changefreq: 'monthly', sources: ['src/components/tools/ToolsHub.astro', 'src/data/tools/kit.json'] }] : []),
+    ...TOOLS.filter((t) => hasEs(t.slug)).map((t) => ({ url: `/es/tools/${t.slug}/`, priority: '0.5', changefreq: 'monthly', sources: [`src/data/tools/${t.slug}.json`] }))
   ].map((page) => ({ ...page, lastmod: lastModified(page.sources) ?? repoLastCommitDate() }));
 
   const authorityPages = authorities.map((entry) => ({

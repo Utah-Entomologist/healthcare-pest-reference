@@ -1,0 +1,76 @@
+{
+ "en": {
+  "title": "Same-Day Photo ID",
+  "subtitle": "Not sure what it is? Text a photo to (801) 477-0223 for a same-day identification.",
+  "audience": "For nursing, environmental services, dietary and maintenance staff.",
+  "version": "Version 1.0, November 10, 2026",
+  "sections": [
+   {
+    "h": "Take a photo that can be identified",
+    "list": [
+     "Get close, hold still and tap the screen to focus on the bug.",
+     "Put a coin or a ruler next to it so the size shows.",
+     "Take one from the top and, if you can, one from the side.",
+     "Take one more, farther back, that shows where it was found."
+    ]
+   },
+   {
+    "h": "Send it to (801) 477-0223 with",
+    "list": [
+     "the facility name and city;",
+     "the exact spot (room or area, wall, shelf, height);",
+     "how many you saw, and when."
+    ]
+   },
+   {
+    "h": "Keep the bug",
+    "p": [
+     "Put it in a sealed bag or cup, or under clear tape on a white card, and write the date and place on it. Keep it until it has been identified. Write the sighting in the pest sighting log."
+    ]
+   },
+   {
+    "cls": "box-alert",
+    "p": [
+     "Text: **(801) 477-0223**"
+    ]
+   }
+  ]
+ },
+ "es": {
+  "title": "Identificación por foto el mismo día",
+  "subtitle": "¿No sabe qué es? Envíe una foto por mensaje de texto al (801) 477-0223 para una identificación el mismo día.",
+  "audience": "Para el personal de enfermería, de servicios ambientales (limpieza), de dietética y de mantenimiento.",
+  "version": "Versión 1.0, 10 de noviembre de 2026",
+  "sections": [
+   {
+    "h": "Tome una foto que se pueda identificar",
+    "list": [
+     "Acérquese, no se mueva y toque la pantalla para enfocar el insecto.",
+     "Ponga una moneda o una regla a su lado para que se vea el tamaño.",
+     "Tome una desde arriba y, si puede, una de lado.",
+     "Tome una más, desde más lejos, que muestre dónde se encontró."
+    ]
+   },
+   {
+    "h": "Envíela al (801) 477-0223 con",
+    "list": [
+     "el nombre del centro y la ciudad;",
+     "el lugar exacto (sala o área, pared, repisa, altura);",
+     "cuántos vio y cuándo."
+    ]
+   },
+   {
+    "h": "Guarde el insecto",
+    "p": [
+     "Póngalo en una bolsa o un vaso sellado, o bajo cinta adhesiva transparente sobre una tarjeta blanca, y anote encima la fecha y el lugar. Guárdelo hasta que se haya identificado. Anote el avistamiento en la bitácora de avistamientos de plagas."
+    ]
+   },
+   {
+    "cls": "box-alert",
+    "p": [
+     "Mensaje de texto: **(801) 477-0223**"
+    ]
+   }
+  ]
+ }
+}

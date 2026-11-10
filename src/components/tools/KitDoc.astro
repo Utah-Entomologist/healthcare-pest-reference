@@ -1,0 +1,105 @@
+---
+/**
+ * Renders one Healthcare Pest Tool (src/data/tools/<slug>.json) as a printable page.
+ * Same schema and output as falcon-brain outreach/kits/_tools/render_kit.py, so the kit PDF and this page agree.
+ * The PDF is this page printed by headless Chrome (scripts/print_tool_pdfs.mjs).
+ */
+import labels from '../../data/tools/labels.json';
+export interface Props { doc: any; lang: 'en' | 'es'; pdf: string; }
+const { doc, lang, pdf } = Astro.props;
+const es = lang === 'es';
+const L = labels as Record<string, { en: string; es: string }>;
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function fmt(t: string): string {
+  let s = esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]*)\]/g, '<span class="fill">[$1]</span>');
+  let last = '';
+  s = s.replace(/\s*\{\{([a-z0-9-]+)\}\}/g, (_m, id) => {
+    const lab = L[id]?.[lang] ?? L[id]?.en ?? id;
+    if (!lab || lab === last) return '';
+    last = lab;
+    return ` <span class="src">(${esc(lab)})</span>`;
+  });
+  return s;
+}
+/** Table cells that are site paths (e.g. /deficiencies/f925/) become links on the web page. */
+function cell(c: string): string {
+  return /^\/[a-z0-9\-\/]+\/$/.test(c.trim()) ? `<a href="${c.trim()}">${esc(c.trim())}</a>` : fmt(c);
+}
+const SERIES = es ? 'Referencia de Plagas en Salud · Herramienta gratuita' : 'Healthcare Pest Reference · Free tool';
+const CLOSE = es
+  ? 'Preparado por <strong>Trenton S. Frazer, M.S., entomólogo certificado (Board Certified Entomologist)</strong> (BCE #B3413) · (801) 477-0223 · Se ofrece una evaluación entomológica gratuita de su centro, sin importar quién le dé el servicio de control de plagas.'
+  : 'Prepared by <strong>Trenton S. Frazer, M.S., Board Certified Entomologist</strong> (BCE #B3413) · (801) 477-0223 · A free Entomological Assessment of your facility is available, whoever does your pest control.';
+const FOOT = es ? 'Se puede copiar y usar libremente. Orientación general; no es asesoría legal.' : 'Free to copy and use. General guidance, not legal advice.';
+---
+<article class="kitdoc">
+  <p class="kd-series">{SERIES}</p>
+  <h1>{doc.title}</h1>
+  {doc.subtitle && <p class="kd-sub" set:html={fmt(doc.subtitle)} />}
+  {doc.audience && <p class="kd-who" set:html={fmt(doc.audience)} />}
+  <p class="no-print kd-dl"><a class="btn" href={`/downloads/tools/${pdf}`} download>{es ? 'PDF para imprimir' : 'Printable PDF'}</a> <button class="btn" type="button" onclick="window.print()">{es ? 'Imprimir' : 'Print'}</button></p>
+  {doc.sections.map((s: any) => (
+    <section class={`kd-sec ${s.cls ?? ''}`}>
+      {s.h && <h2 set:html={fmt(s.h)} />}
+      {s.intro && <p class="kd-intro" set:html={fmt(s.intro)} />}
+      {s.p && s.p.map((p: string) => <p set:html={fmt(p)} />)}
+      {s.list && (s.ordered ? <ol>{s.list.map((x: string) => <li set:html={fmt(x)} />)}</ol> : <ul>{s.list.map((x: string) => <li set:html={fmt(x)} />)}</ul>)}
+      {s.checks && <ul class="kd-checks">{s.checks.map((x: string) => <li><span class="box" aria-hidden="true"></span><span set:html={fmt(x)} /></li>)}</ul>}
+      {s.fields && <div class="kd-fields">{s.fields.map((x: string) => <div class="kd-field"><span set:html={fmt(x)} /><span class="line"></span></div>)}</div>}
+      {s.table && (
+        <table class="kd-table">
+          <thead><tr>{s.table.cols.map((c: string) => <th set:html={fmt(c)} />)}</tr></thead>
+          <tbody>
+            {(s.table.rows ?? []).map((r: string[]) => <tr>{r.map((c) => <td set:html={cell(c)} />)}</tr>)}
+            {Array.from({ length: s.table.blank_rows ?? 0 }).map(() => <tr class="blank">{s.table.cols.map(() => <td></td>)}</tr>)}
+          </tbody>
+        </table>
+      )}
+      {s.note && <p class="kd-note" set:html={fmt(s.note)} />}
+    </section>
+  ))}
+  <footer class="kd-close"><span set:html={CLOSE} /><br /><span class="kd-ver">{doc.version} · {FOOT}</span></footer>
+</article>
+<style is:global>
+  .kitdoc .kd-series { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text-meta); margin-bottom: 0.3rem; }
+  .kitdoc .kd-sub { font-family: var(--font-serif); font-size: 1.08rem; margin-top: -0.6rem; }
+  .kitdoc .kd-who { font-size: 0.85rem; color: var(--color-text-muted); border-bottom: 1px solid var(--color-rule); padding-bottom: 0.45rem; }
+  .kitdoc .src { color: var(--color-text-meta); font-size: 0.78em; white-space: nowrap; }
+  .kitdoc .fill { background: #fff3b0; padding: 0 2px; }
+  .kitdoc .kd-note { font-size: 0.86rem; color: var(--color-text-muted); }
+  .kitdoc .btn, .tl-hub .btn { display: inline-block; padding: 0.4rem 0.9rem; border: 1px solid var(--color-primary); background: var(--color-primary); color: #fff; font: inherit; font-size: 0.9rem; text-decoration: none; cursor: pointer; border-radius: 2px; }
+  .kitdoc .kd-checks { list-style: none; margin-left: 0; }
+  .kitdoc .kd-checks li { display: grid; grid-template-columns: 1.15rem 1fr; gap: 0.45rem; padding: 0.25rem 0; border-bottom: 1px dotted var(--color-rule); margin: 0; }
+  .kitdoc .kd-checks .box { width: 0.85rem; height: 0.85rem; border: 1.5px solid var(--color-primary); margin-top: 0.25rem; }
+  .kitdoc .kd-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.2rem; }
+  .kitdoc .wide .kd-fields { grid-template-columns: 1fr; }
+  .kitdoc .kd-field { display: flex; gap: 0.4rem; align-items: flex-end; padding: 0.4rem 0 0.1rem; font-size: 0.9rem; }
+  .kitdoc .kd-field span:first-child { white-space: nowrap; }
+  .kitdoc .kd-field .line { flex: 1; border-bottom: 1px solid #8a959c; min-width: 3rem; height: 1rem; }
+  .kitdoc .kd-table { width: 100%; display: table !important; border-collapse: collapse; font-size: 0.82rem; }
+  .kitdoc .kd-table th, .kitdoc .kd-table td { border: 1px solid var(--color-rule); padding: 0.28rem 0.35rem; text-align: left; vertical-align: top; }
+  .kitdoc .kd-table tr.blank td { height: 1.55rem; }
+  .kitdoc .logsec .kd-table tr.blank td { height: 2.05rem; }
+  .kitdoc .box-alert { border-left: 4px solid var(--color-primary); background: var(--color-bg-subtle); padding: 0.35rem 0.6rem; }
+  .kitdoc .kd-close { margin-top: 1rem; padding-top: 0.45rem; border-top: 2px solid var(--color-primary); font-size: 0.82rem; }
+  .kitdoc .kd-ver { color: var(--color-text-meta); font-size: 0.72rem; }
+  @media print {
+    @page { size: letter; margin: 11mm 12mm; }
+    html { font-size: 9.2pt !important; }
+    body { background: #fff; }
+    .site-header, .site-footer { display: none !important; }
+    main { max-width: none !important; padding: 0 !important; margin: 0 !important; }
+    .kitdoc h1 { font-size: 17pt; margin-bottom: 0.4rem; }
+    .kitdoc h2 { font-size: 11pt; margin-top: 0.4rem !important; margin-bottom: 0.2rem !important; padding-top: 0 !important; padding-bottom: 0.1rem !important; line-height: 1.2; break-after: avoid; }
+    .kitdoc { line-height: 1.38; }
+    .kitdoc .kd-checks li { padding: 0.16rem 0; }
+    .kitdoc .kd-sub { margin-top: -0.3rem; margin-bottom: 0.2rem; }
+    .kitdoc .kd-who { margin-bottom: 0.3rem; padding-bottom: 0.3rem; }
+    .kitdoc p { margin: 0.2rem 0 0.4rem; }
+    .kitdoc .kd-table { font-size: 8.3pt; }
+    .kitdoc tr, .kitdoc .kd-checks li, .kitdoc .kd-field { break-inside: avoid; }
+    .kitdoc .fill { background: none; }
+    .kitdoc .kd-close { margin-top: 0.35rem; padding-top: 0.3rem; }
+    .kitdoc a { color: inherit; text-decoration: none; }
+    .tools-related, .breadcrumbs, nav[aria-label="Breadcrumb"], .no-print { display: none !important; }
+  }
+</style>

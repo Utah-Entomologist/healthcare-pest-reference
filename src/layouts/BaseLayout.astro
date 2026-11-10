@@ -20,6 +20,8 @@ export interface Props {
   noindex?: boolean;
   /** Hide the sitewide register form in the footer (used on the register pages themselves). */
   hideFooterRegister?: boolean;
+  /** Page language for <html lang>; the Spanish free-tool pages pass 'es'. */
+  lang?: 'en' | 'es';
 }
 
 const {
@@ -29,6 +31,7 @@ const {
   breadcrumbs,
   ogType = 'website',
   noindex = false,
+  lang = 'en',
   hideFooterRegister = false
 } = Astro.props;
 
@@ -54,7 +57,7 @@ const crumbs: Crumb[] | undefined = breadcrumbs
 ---
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang={lang}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -611,6 +614,7 @@ const crumbs: Crumb[] | undefined = breadcrumbs
       <nav class="site-nav">
         <a href="/authorities/" class={currentPath.startsWith('/authorities') ? 'active' : ''}>Authorities</a>
         <a href="/deficiencies/" class={currentPath.startsWith('/deficiencies') ? 'active' : ''}>Deficiencies</a>
+        <a href="/tools/" class={currentPath.startsWith('/tools') || currentPath.startsWith('/es/tools') ? 'active' : ''}>Tools</a>
         <a href="/methodology/" class={currentPath === '/methodology/' ? 'active' : ''}>Methodology</a>
         <a href="/about/" class={currentPath === '/about/' ? 'active' : ''}>About</a>
       </nav>

@@ -1,0 +1,72 @@
+{
+ "en": {
+  "title": "Questions to Ask Any Pest Control Company",
+  "subtitle": "For whoever you use now or are thinking about. A good company answers these easily and in writing.",
+  "audience": "For the administrator, environmental services director or infection preventionist.",
+  "version": "Version 1.0, November 10, 2026",
+  "sections": [
+   {
+    "h": "The questions",
+    "ordered": true,
+    "list": [
+     "**What is your Utah commercial pesticide business license number, and is the person who will treat our building a licensed commercial applicator?** The Utah Department of Agriculture and Food licenses commercial pesticide businesses that provide pest control services (license type 4000) and individual applicators who apply pesticide for hire (type 4001).{{udaf-lic-4000}}{{udaf-lic-4001}}",
+     "**Will we get a written record after every visit:** what was found, where, what was done, and anything applied?",
+     "**How do you confirm what a pest is before you treat it?**",
+     "**What will you ask us to fix** (doors, gaps, trash, clutter, moisture), and will you put it in writing?",
+     "**Where are your monitoring devices and traps,** and will you give us a map of them?",
+     "**Who do our staff call when they see a pest,** and can they text you a photo?",
+     "**What do you need from us before a visit,** and how much notice will you give?",
+     "**Can we see your certificate of insurance?**",
+     "**Will each service report show, area by area, what you inspected and found, the exclusion and sanitation work, and any product applied?**",
+     "**Will you send us trend reports we can take to our infection prevention and quality committees?**"
+    ]
+   },
+   {
+    "h": "Write down the answers",
+    "cls": "wide",
+    "fields": [
+     "Company",
+     "Business license no.",
+     "Applicator and license no.",
+     "Phone / text line",
+     "Date asked"
+    ]
+   }
+  ]
+ },
+ "es": {
+  "title": "Preguntas para cualquier compañía de control de plagas",
+  "subtitle": "Para la compañía que usa ahora o la que está considerando. Una buena compañía las responde fácilmente y por escrito.",
+  "audience": "Para el administrador, el director de servicios ambientales (limpieza) o el especialista en prevención de infecciones.",
+  "version": "Versión 1.0, 10 de noviembre de 2026",
+  "sections": [
+   {
+    "h": "Las preguntas",
+    "ordered": true,
+    "list": [
+     "**¿Cuál es su número de licencia de Utah de negocio comercial de pesticidas, y la persona que tratará nuestro edificio es un aplicador comercial con licencia?** El Departamento de Agricultura y Alimentos de Utah otorga licencias a los negocios comerciales de pesticidas que prestan servicios de control de plagas (licencia tipo 4000) y a los aplicadores individuales que aplican pesticidas a cambio de pago (tipo 4001).{{udaf-lic-4000}}{{udaf-lic-4001}}",
+     "**¿Recibiremos un registro escrito después de cada visita:** qué se encontró, dónde, qué se hizo y todo lo que se aplicó?",
+     "**¿Cómo confirman qué plaga es antes de tratarla?**",
+     "**¿Qué nos pedirán arreglar** (puertas, aberturas, basura, cosas amontonadas, humedad), y nos lo darán por escrito?",
+     "**¿Dónde están sus dispositivos de monitoreo y trampas,** y nos darán un mapa de ellos?",
+     "**¿A quién llama nuestro personal cuando ve una plaga,** y puede enviarles una foto por mensaje de texto?",
+     "**¿Qué necesitan de nosotros antes de una visita,** y con cuánta anticipación nos avisarán?",
+     "**¿Podemos ver su certificado de seguro?**",
+     "**¿Cada informe de servicio mostrará, área por área, lo que inspeccionaron y encontraron, el trabajo de exclusión y de saneamiento, y cualquier producto aplicado?**",
+     "**¿Nos enviarán informes de tendencias que podamos llevar a nuestros comités de prevención de infecciones y de calidad?**"
+    ]
+   },
+   {
+    "h": "Anote las respuestas",
+    "cls": "wide",
+    "fields": [
+     "Compañía",
+     "N.º de licencia del negocio",
+     "Aplicador y n.º de licencia",
+     "Teléfono / mensajes de texto",
+     "Fecha de la consulta"
+    ]
+   }
+  ]
+ }
+}

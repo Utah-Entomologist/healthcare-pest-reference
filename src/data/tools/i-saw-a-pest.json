@@ -1,0 +1,82 @@
+{
+ "en": {
+  "title": "\"I Saw a Pest\" Card",
+  "subtitle": "What to note, who to tell, and what not to do. Post it where staff see it.",
+  "audience": "For nursing, environmental services, dietary and maintenance staff.",
+  "version": "Version 1.0, November 10, 2026",
+  "sections": [
+   {
+    "h": "Do this, in order",
+    "ordered": true,
+    "list": [
+     "**Note exactly where.** \"Room 112, behind the bed, at the baseboard\" is worth more than \"on the unit.\"",
+     "**Catch it or photograph it.** A bug under clear tape, in a sealed bag or cup, or a sharp photo next to a coin can be identified. Keep it until someone has seen it.",
+     "**Tell the charge nurse or the environmental services supervisor now,** not at the end of your shift.",
+     "**Write it in the pest sighting log:** date, time, exact place, what you saw, how many, who you told.",
+     "**Text the photo to (801) 477-0223** for a same-day identification.",
+     "**In a patient care, sterile, food or medication area, tell infection prevention too.**"
+    ]
+   },
+   {
+    "h": "Do not",
+    "list": [
+     "**Don't spray it** or bring in a bug spray from home or a store. Report it instead.",
+     "**Don't sweep or vacuum mouse or rat droppings.** CDC says not to vacuum or sweep rodent urine, droppings or nesting materials, because it can put tiny droplets containing viruses into the air.{{cdc-no-sweep}}{{cdc-why}}",
+     "**Don't move things out of the spot** (linens, supplies, furniture) until your supervisor says so.",
+     "**Don't throw the bug away** before it has been photographed or kept.",
+     "**Don't guess out loud** in front of patients, residents or families. \"Thank you, I'm reporting it now\" is enough."
+    ]
+   },
+   {
+    "h": "If you find droppings: CDC cleanup steps",
+    "ordered": true,
+    "list": [
+     "Put on rubber or plastic gloves.{{cdc-gloves}}",
+     "Spray the droppings with a bleach solution or an EPA-registered disinfectant until very wet, and let it soak for 5 minutes or as the disinfectant label says.{{cdc-spray}}",
+     "Wipe it up with paper towels and throw them in a covered garbage can.{{cdc-wipe}}",
+     "Mop or sponge the area with a disinfectant.{{cdc-mop}} Wash your hands with soap and warm water after you take the gloves off.{{cdc-wash}}"
+    ]
+   }
+  ]
+ },
+ "es": {
+  "title": "Tarjeta \"Vi una plaga\"",
+  "subtitle": "Qué anotar, a quién avisar y qué no hacer. Póngala donde el personal la vea.",
+  "audience": "Para el personal de enfermería, de servicios ambientales (limpieza), de dietética y de mantenimiento.",
+  "version": "Versión 1.0, 10 de noviembre de 2026",
+  "sections": [
+   {
+    "h": "Haga esto, en orden",
+    "ordered": true,
+    "list": [
+     "**Anote exactamente dónde.** \"Habitación 112, detrás de la cama, en el zócalo\" vale más que \"en la unidad.\"",
+     "**Atrápelo o tómele una foto.** Un insecto bajo cinta adhesiva transparente, en una bolsa o un vaso sellado, o una foto nítida junto a una moneda se puede identificar. Guárdelo hasta que alguien lo haya visto.",
+     "**Avísele ahora a la enfermera(o) a cargo o al supervisor de servicios ambientales (limpieza),** no al terminar su turno.",
+     "**Anótelo en la bitácora de avistamientos de plagas:** fecha, hora, lugar exacto, qué vio, cuántos, a quién le avisó.",
+     "**Envíe la foto por mensaje de texto al (801) 477-0223** para una identificación el mismo día.",
+     "**En un área de atención a pacientes, estéril, de alimentos o de medicamentos, avísele también a prevención de infecciones.**"
+    ]
+   },
+   {
+    "h": "No haga esto",
+    "list": [
+     "**No lo rocíe** ni traiga un insecticida en aerosol de su casa o de una tienda. Mejor repórtelo.",
+     "**No barra ni aspire el excremento de ratón o de rata.** Los CDC dicen que no se debe aspirar ni barrer la orina, el excremento ni el material de los nidos de roedores, porque eso puede lanzar al aire gotitas diminutas que contienen virus.{{cdc-no-sweep}}{{cdc-why}}",
+     "**No saque cosas del lugar** (ropa de cama, suministros, muebles) hasta que su supervisor lo indique.",
+     "**No tire el insecto** antes de tomarle una foto o guardarlo.",
+     "**No haga suposiciones en voz alta** frente a los pacientes, los residentes o las familias. \"Gracias, ya lo estoy reportando\" es suficiente."
+    ]
+   },
+   {
+    "h": "Si encuentra excremento: pasos de limpieza de los CDC",
+    "ordered": true,
+    "list": [
+     "Póngase guantes de hule o de plástico.{{cdc-gloves}}",
+     "Rocíe el excremento con una solución de cloro o un desinfectante registrado ante la EPA hasta que quede muy mojado, y déjelo remojar 5 minutos o lo que indique la etiqueta del desinfectante.{{cdc-spray}}",
+     "Límpielo con toallas de papel y tírelas en un bote de basura con tapa.{{cdc-wipe}}",
+     "Trapee el área o pásele una esponja con desinfectante.{{cdc-mop}} Lávese las manos con agua tibia y jabón después de quitarse los guantes.{{cdc-wash}}"
+    ]
+   }
+  ]
+ }
+}

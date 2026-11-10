@@ -1,0 +1,14 @@
+---
+import ToolPage from '../../../components/tools/ToolPage.astro';
+import ToolsHub from '../../../components/tools/ToolsHub.astro';
+import { TOOLS } from '../../../data/tools/index';
+/** ES hub (/es/tools/) and ES part pages are generated only for parts whose JSON has an "es" doc; none exist, none are built. */
+export async function getStaticPaths() {
+  const all = import.meta.glob('../../../data/tools/*.json', { eager: true }) as Record<string, any>;
+  const es = TOOLS.filter((t) => { const d = all[`../../../data/tools/${t.slug}.json`]; return !!(d.default ?? d).es; });
+  if (!es.length) return [];
+  return [{ params: { slug: undefined } }, ...es.map((t) => ({ params: { slug: t.slug } }))];
+}
+const { slug } = Astro.params;
+---
+{slug ? <ToolPage slug={slug} lang="es" /> : <ToolsHub lang="es" />}

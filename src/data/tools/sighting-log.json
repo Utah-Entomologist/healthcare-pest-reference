@@ -1,0 +1,60 @@
+{
+ "en": {
+  "title": "Pest Sighting Log",
+  "subtitle": "One line every time anyone sees a pest or signs of one. Keep it with your pest company's service records.",
+  "audience": "For nursing, environmental services, dietary and maintenance staff. Keep it behind the pest control service reports in the survey binder.",
+  "version": "Version 1.0, November 10, 2026",
+  "sections": [
+   {
+    "cls": "logsec",
+    "table": {
+     "cols": [
+      "Date",
+      "Time",
+      "Exact location",
+      "What was seen (pest, live or dead, how many)",
+      "Seen by",
+      "Told (who, when)",
+      "Action taken",
+      "Photo? (Y/N)",
+      "Pest co. called (date)",
+      "Closed (date, initials)"
+     ],
+     "blank_rows": 19
+    }
+   },
+   {
+    "note": "Write the exact place: room or area, wall, shelf, height. A week with no sightings can stay blank; a sighting left off the log is a gap."
+   }
+  ]
+ },
+ "es": {
+  "title": "Bitácora de avistamientos de plagas",
+  "subtitle": "Una línea cada vez que alguien vea una plaga o señales de una. Guárdela con los registros de servicio de su compañía de control de plagas.",
+  "audience": "Para el personal de enfermería, de servicios ambientales (limpieza), de dietética y de mantenimiento. Guárdela detrás de los informes de servicio de control de plagas en la carpeta para la inspección.",
+  "version": "Versión 1.0, 10 de noviembre de 2026",
+  "sections": [
+   {
+    "cls": "logsec",
+    "table": {
+     "cols": [
+      "Fecha",
+      "Hora",
+      "Lugar exacto",
+      "Qué se vio (plaga, viva o muerta, cuántas)",
+      "Visto por",
+      "Se avisó a (quién, cuándo)",
+      "Acción tomada",
+      "¿Foto? (S/N)",
+      "Se llamó a cía. de plagas (fecha)",
+      "Cerrado (fecha, iniciales)"
+     ],
+     "blank_rows": 19
+    }
+   },
+   {
+    "note": "Anote el lugar exacto: sala o área, pared, repisa, altura. Una semana sin avistamientos puede quedar en blanco; un avistamiento que no se anota es un hueco en el registro."
+   }
+  ]
+ }
+}

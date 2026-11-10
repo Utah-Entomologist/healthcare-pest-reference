@@ -1,0 +1,45 @@
+---
+/** The /tools/ hub: the Healthcare Pest Tools. Text in src/data/tools/kit.json. In ES, lists tools that have an ES doc and links English-only tools to their English page. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import labels from '../../data/tools/labels.json';
+import kit from '../../data/tools/kit.json';
+import { SITE_URL } from '../../lib/site';
+import { TOOLS, ALL_FILE } from '../../data/tools/index';
+export interface Props { lang: 'en' | 'es'; }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const L = labels as Record<string, { en: string; es: string }>;
+const k = kit as any;
+const name: string = k.name[lang] ?? k.name.en;
+const tagline: string = k.tagline[lang] ?? k.tagline.en;
+const intro: string[] = (k.intro[lang] && k.intro[lang].length ? k.intro[lang] : k.intro.en);
+const all = import.meta.glob('../../data/tools/*.json', { eager: true }) as Record<string, any>;
+const docs = TOOLS.map((t) => {
+  const d = all[`../../data/tools/${t.slug}.json`].default ?? all[`../../data/tools/${t.slug}.json`];
+  const hasEs = !!d.es;
+  const use = lang === 'es' && hasEs ? 'es' : 'en';
+  return { ...t, doc: d[use], href: `${use === 'es' ? '/es/tools/' : '/tools/'}${t.slug}/` };
+});
+const anyEs = docs.some((t) => t.href.startsWith('/es/'));
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const fmt = (t: string) => { let last = ''; return esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\s*\{\{([a-z0-9-]+)\}\}/g, (_m, id) => { const lab = L[id]?.[lang] ?? L[id]?.en ?? id; if (!lab || lab === last) return ''; last = lab; return ` <span class="src">(${esc(lab)})</span>`; }); };
+const strip = (t: string) => t.replace(/\s*\{\{[a-z0-9-]+\}\}/g, '').replace(/\*\*/g, '');
+const base = es ? '/es/tools/' : '/tools/';
+---
+<BaseLayout lang={lang} title={name} description={tagline} breadcrumbs={[{ name: es ? 'Herramientas' : 'Tools', url: `${SITE_URL}${base}` }]}>
+  <style is:global>
+    .tl-hub .tl-tool { border-bottom: 1px solid var(--color-rule); padding: 0.9rem 0; }
+    .tl-hub .tl-tool h2 { margin: 0 0 0.3rem; padding: 0; border: 0; font-size: 1.12rem; }
+    .tl-hub .tl-tool p { margin: 0; font-size: 0.93rem; }
+    .tl-hub .src { color: var(--color-text-meta); font-size: 0.78em; white-space: nowrap; }
+    .tl-hub .btn { display: inline-block; padding: 0.4rem 0.9rem; border: 1px solid var(--color-primary); background: var(--color-primary); color: #fff; font-size: 0.9rem; text-decoration: none; border-radius: 2px; }
+  </style>
+  <div class="tl-hub">
+    <h1>{name}</h1>
+    <p class="lede">{tagline}</p>
+    {intro.map((p) => <p set:html={fmt(p)} />)}
+    <p><a class="btn" href={`/downloads/tools/${ALL_FILE}_${anyEs ? lang.toUpperCase() : 'EN'}.pdf`} download>{es && anyEs ? 'Todas las herramientas en un PDF' : 'All tools as one PDF'}</a></p>
+    {docs.map((t) => <div class="tl-tool"><h2><a href={t.href}>{strip(t.doc.title)}</a></h2><p set:html={fmt(t.doc.subtitle)} /></div>)}
+    <p><a href="/deficiencies/">{es ? 'Páginas de deficiencias (Deficiencies)' : 'Deficiencies pages'}</a></p>
+  </div>
+</BaseLayout>

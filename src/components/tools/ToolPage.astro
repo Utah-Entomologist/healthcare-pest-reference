@@ -1,0 +1,27 @@
+---
+/** One Healthcare Pest Tool in one language, inside the site layout. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import KitDoc from './KitDoc.astro';
+import { SITE_URL } from '../../lib/site';
+import { TOOLS } from '../../data/tools/index';
+export interface Props { slug: string; lang: 'en' | 'es'; }
+const { slug, lang } = Astro.props;
+const es = lang === 'es';
+const all = import.meta.glob('../../data/tools/*.json', { eager: true }) as Record<string, any>;
+const mod = all[`../../data/tools/${slug}.json`];
+if (!mod) throw new Error(`no tool json for ${slug}`);
+const data = mod.default ?? mod;
+const doc = data[lang] ?? data.en;
+const meta = TOOLS.find((t) => t.slug === slug)!;
+const base = es ? '/es/tools/' : '/tools/';
+const strip = (t: string) => t.replace(/\s*\{\{[a-z0-9-]+\}\}/g, '').replace(/\*\*/g, '');
+---
+<BaseLayout
+  lang={lang}
+  title={strip(doc.title)}
+  description={strip(doc.subtitle)}
+  breadcrumbs={[{ name: es ? 'Herramientas' : 'Tools', url: `${SITE_URL}${base}` }, { name: strip(doc.title), url: `${SITE_URL}${base}${slug}/` }]}
+>
+  <KitDoc doc={doc} lang={lang} pdf={`${meta.file}_${lang.toUpperCase()}.pdf`} />
+  <p class="no-print tools-related"><a href={base}>{es ? '← Todas las herramientas' : '← All tools'}</a></p>
+</BaseLayout>

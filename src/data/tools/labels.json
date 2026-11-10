@@ -1,0 +1,138 @@
+{
+ "cdc-gloves": {
+  "en": "CDC",
+  "es": "CDC"
+ },
+ "cdc-mop": {
+  "en": "CDC",
+  "es": "CDC"
+ },
+ "cdc-no-sweep": {
+  "en": "CDC",
+  "es": "CDC"
+ },
+ "cdc-spray": {
+  "en": "CDC",
+  "es": "CDC"
+ },
+ "cdc-wash": {
+  "en": "CDC",
+  "es": "CDC"
+ },
+ "cdc-why": {
+  "en": "CDC",
+  "es": "CDC"
+ },
+ "cdc-wipe": {
+  "en": "CDC",
+  "es": "CDC"
+ },
+ "hpr-a0700": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0700-cred": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0700-trend": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0701": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0701-wo": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0722-kitchen": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0722-recv": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0747": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0747-ip": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0749-outpt": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0749-policy": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0750": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0750-evs": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-a0758": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-ec0202": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-ec0206": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-f925": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-f925-title": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-pe01": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-pe01-ca": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-pe01-svc": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-pe01-trend": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-pe02-inv": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-pe02-sds": {
+  "en": "",
+  "es": ""
+ },
+ "hpr-pe02-seg": {
+  "en": "",
+  "es": ""
+ },
+ "udaf-lic-4000": {
+  "en": "Utah Dept. of Agriculture and Food",
+  "es": "Depto. de Agricultura y Alimentos de Utah"
+ },
+ "udaf-lic-4001": {
+  "en": "Utah Dept. of Agriculture and Food",
+  "es": "Depto. de Agricultura y Alimentos de Utah"
+ }
+}

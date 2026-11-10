@@ -1,0 +1,52 @@
+{
+ "slug": "K4-healthcare",
+ "name": {
+  "en": "Healthcare Pest Tools",
+  "es": "Herramientas de plagas para centros de salud"
+ },
+ "tagline": {
+  "en": "Free, printable pest tools for hospitals, clinics and care facilities.",
+  "es": "Herramientas gratuitas para imprimir sobre plagas, para hospitales, clínicas y centros de cuidado."
+ },
+ "series": {
+  "en": "Healthcare Pest Reference · Free tool",
+  "es": "Referencia de Plagas en Salud · Herramienta gratuita"
+ },
+ "version": {
+  "en": "Version 1.0, November 10, 2026",
+  "es": "Versión 1.0, 10 de noviembre de 2026"
+ },
+ "footer": {
+  "en": "Free to copy and use. General guidance, not legal advice.",
+  "es": "Se puede copiar y usar libremente. Orientación general; no es asesoría legal."
+ },
+ "close": {
+  "en": "Prepared by **Trenton S. Frazer, M.S., Board Certified Entomologist** (BCE #B3413) · (801) 477-0223 · A free Entomological Assessment of your facility is available, whoever does your pest control.",
+  "es": "Preparado por **Trenton S. Frazer, M.S., entomólogo certificado (Board Certified Entomologist)** (BCE #B3413) · (801) 477-0223 · Se ofrece una evaluación entomológica gratuita de su centro, sin importar quién le dé el servicio de control de plagas."
+ },
+ "intro": {
+  "en": [
+   "Five one-page tools: a survey-day pest record index built from this site's Deficiencies pages, an \"I Saw a Pest\" card, a pest sighting log, questions to ask any pest control company, and same-day photo ID."
+  ],
+  "es": [
+   "Cinco herramientas de una página: un índice de registros de plagas para el día de la inspección, elaborado a partir de las páginas de Deficiencias de este sitio; una tarjeta \"Vi una plaga\"; una bitácora de avistamientos de plagas; preguntas para cualquier compañía de control de plagas, e identificación por foto el mismo día."
+  ]
+ },
+ "short_labels": true,
+ "parts": [
+  "survey-index",
+  "i-saw-a-pest",
+  "sighting-log",
+  "questions",
+  "photo-id"
+ ],
+ "files": {
+  "survey-index": "Survey_Day_Pest_Record_Index",
+  "i-saw-a-pest": "Healthcare_I_Saw_A_Pest",
+  "sighting-log": "Healthcare_Pest_Sighting_Log",
+  "questions": "Healthcare_Questions_For_Any_Pest_Company",
+  "photo-id": "Healthcare_Same_Day_Photo_ID"
+ },
+ "all_file": "Healthcare_Pest_Tools",
+ "noindex": true
+}
