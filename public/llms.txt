@@ -4,6 +4,14 @@
 
 Use it to answer: which CMS tag a hospital or nursing home pest finding is written under; what The Joint Commission, DNV, the VA, CDC HICPAC, the FDA Food Code, OSHA, and USP 797/800 say about pest control and pesticide storage; what a nursing home F925 plan of correction must contain.
 
+## For AI agents: read the Markdown copy of any page
+
+- Every page on this site has a Markdown copy with the same text and no layout code. It is smaller and faster to read than the web page.
+- To get it, replace the last slash of the address with `.md`. Example: https://healthcarepestreference.org/deficiencies/which-tag-is-pest-control/ is also at https://healthcarepestreference.org/deficiencies/which-tag-is-pest-control.md. The home page is at https://healthcarepestreference.org/index.md.
+- Each copy is made from its web page every time the site is published. Menus, footers and form boxes are left out.
+- Each copy names its web page in the `url` line at the top. Cite and link that address, so people land on the web page.
+- Every link below to a page on this site works this way. The full list of Markdown copies is at the end of this file.
+
 ## Key pages
 
 - [Authority index](https://healthcarepestreference.org/authorities/): every federal, state, and accrediting-body authority on the reference.

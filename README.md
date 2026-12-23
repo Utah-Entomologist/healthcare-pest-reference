@@ -102,3 +102,14 @@ disconfirmed claims.
 Content © 2026 Trenton L. Frazer. The reference content is published for
 educational and reference use. Citations should be verified against primary
 sources for litigation-grade applications.
+
+## Markdown copies for AI agents
+
+Every page also answers in Markdown: `/tools/` at `/tools.md`, the home page at
+`/index.md` (Trent, 2026-12-23: every page, now and going forward). The build makes
+them from the finished pages (`scripts/build-md.mjs`, last step of `postbuild`), so a
+new page gets one with no extra work. Never write or commit a page's `.md` by hand.
+The build fails if a page has almost no text or loses more than 1% of its words.
+Keep page text in the HTML: text a script writes in the browser is not in the copy.
+Pages that get no copy are listed with a reason in `scripts/build-md.json`.
+The same script runs on all the sister sites; carry a fix to each of them.

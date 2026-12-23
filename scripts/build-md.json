@@ -1,0 +1,10 @@
+{
+  "origin": "https://healthcarepestreference.org",
+  "host": "cloudflare",
+  "publisher": "Healthcare Pest Reference (Trenton S. Frazer, BCE #B3413)",
+  "contact": "Healthcare Pest Reference. Contact: https://healthcarepestreference.org/consulting/",
+  "exclude": {
+    "404.html": "Error page."
+  },
+  "drop": {}
+}
