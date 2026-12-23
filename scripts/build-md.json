@@ -1,0 +1,10 @@
+{
+  "origin": "https://correctionspestreference.org",
+  "host": "netlify",
+  "publisher": "Corrections Pest Reference (Trenton S. Frazer, BCE #B3413)",
+  "contact": "Corrections Pest Reference. Contact: https://frazerappliedentomology.com/contact/",
+  "exclude": {
+    "404.html": "Error page."
+  },
+  "drop": {}
+}

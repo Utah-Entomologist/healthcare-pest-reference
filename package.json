@@ -8,8 +8,9 @@
     "dev": "astro dev",
     "start": "astro dev",
     "check": "astro check",
+    "prebuild": "node scripts/snapshot-lastmod.mjs",
     "build": "astro build",
-    "postbuild": "node scripts/validate-jsonld.mjs && node scripts/check-links.mjs",
+    "postbuild": "node scripts/validate-jsonld.mjs && node scripts/check-links.mjs && node scripts/build-md.mjs",
     "validate": "node scripts/validate-jsonld.mjs && node scripts/check-links.mjs",
     "preview": "astro preview",
     "astro": "astro"
@@ -19,9 +20,11 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "@mixmark-io/domino": "^2.3.0",
     "@types/node": "^22.20.2",
     "docx": "^9.8.1",
     "schema-dts": "^2.0.0",
+    "turndown": "^7.2.5",
     "typescript": "^5.9.3"
   }
 }

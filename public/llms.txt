@@ -4,6 +4,14 @@
 
 Use it to answer: what does a state's jail standard require for pest and vermin control; what federal detention standards (ICE, U.S. Marshals Service, Bureau of Prisons) require; what records show a jail responded to a pest grievance.
 
+## For AI agents: read the Markdown copy of any page
+
+- Every page on this site has a Markdown copy with the same text and no layout code. It is smaller and faster to read than the web page.
+- To get it, replace the last slash of the address with `.md`. Example: https://correctionspestreference.org/tools/compliance-map/ is also at https://correctionspestreference.org/tools/compliance-map.md. The home page is at https://correctionspestreference.org/index.md.
+- Each copy is made from its web page every time the site is published. Menus, footers and form boxes are left out.
+- Each copy names its web page in the `url` line at the top. Cite and link that address, so people land on the web page.
+- Every link below to a page on this site works this way. The full list of Markdown copies is at the end of this file.
+
 ## Key pages
 
 - [30-state comparison of jail pest standards](https://correctionspestreference.org/state-jail-standards/): the pest provision of each state's jail standards, side by side, quoted verbatim, with frequency, provider, and legal force.
