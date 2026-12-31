@@ -101,7 +101,7 @@ This is the enforceable service-record specification for Utah. Nine elements, re
 
 > "A person may not apply a pesticide by aircraft or air blast sprayers to property abutting or adjacent to schools in session, hospitals, nursing homes, or other similar establishments, when occupied, under conditions that may result in contamination of these establishments or their premises."
 
-This is the one place in R68-7 where hospitals and nursing homes are named as such.
+This is the one provision in R68-7 that limits how pesticides may be applied near hospitals and nursing homes.
 
 ## What It Means in Plain Language
 
