@@ -1,10 +1,10 @@
 ---
 title: "Utah Administrative Code R68-7 — Utah Pesticide Control Rule"
 authority_type: "state regulator"
-citation: "Utah Admin. Code R68-7, Utah Pesticide Control Rule, administered by Utah Department of Agriculture and Food (UDAF), last changed September 7, 2022"
-last_verified: 2026-09-12
+citation: "Utah Admin. Code R68-7, Utah Pesticide Control Rule, administered by Utah Department of Agriculture and Food (UDAF), current version effective December 22, 2026"
+last_verified: 2026-12-30
 date_published: 2026-06-01
-source_url: "https://adminrules.utah.gov/public/rule/R68-7/Current%20Rules"
+source_url: "https://adminrules.utah.gov/Rule/140/51/8450/R68-7"
 source_tier: 1
 source_confidence: "HIGH"
 paywalled: false
@@ -71,7 +71,7 @@ Commercial and Non-Commercial applicators must score 70% or higher on the pestic
 
 > "(10) Commercial Pesticide Applicator and Commercial Pesticide Business License Recertification and Renewal.
 > (a) Each commercial pesticide applicator and commercial pesticide business license shall expire on December 31 of the third calendar year following its issuance.
-> (b) Commercial pesticide applicators shall recertify before their license expires, and may be subject to re-examination at any time during their valid license period.
+> (b) Commercial pesticide applicators shall recertify before their license expires and may be subject to re-examination at any time during their valid license period.
 > (c) Recertification options include:
 > (i) completion of the original certification process by taking the required pesticide core and pesticide category tests and successfully completing each required test with a minimum score of 70%; or
 > (ii) participation in approved CEUs and accumulating the required amount of 24 total CEU credits during the licensure period. A minimum of two credits in law, six in safety, and ten in pesticide use are required, while any combination of the three categories may be used for the remaining six credits."
@@ -99,9 +99,9 @@ This is the enforceable service-record specification for Utah. Nine elements, re
 
 **Hospital-specific application restriction — R68-7-19(8), verbatim:**
 
-> "No pesticides shall be applied by aircraft or air blast sprayers to property abutting or adjacent to schools in session, hospitals, nursing homes, or other similar establishments, when occupied, under conditions that may result in contamination of these establishments or their premises."
+> "A person may not apply a pesticide by aircraft or air blast sprayers to property abutting or adjacent to schools in session, hospitals, nursing homes, or other similar establishments, when occupied, under conditions that may result in contamination of these establishments or their premises."
 
-This is the one place in R68-7 where hospitals and nursing homes are named as such.
+This is the one provision in R68-7 that limits how pesticides may be applied near hospitals and nursing homes.
 
 ## What It Means in Plain Language
 
@@ -109,7 +109,7 @@ Utah R68-7 establishes the legal floor for who may apply pesticides commercially
 
 **The category most directly relevant to healthcare facility pest management is Category 7 — Structural and Health Related Pest Control.** The rule's own definition, at R68-7-7(7), verbatim:
 
-> "This category includes applicators applying pesticides in, on, or around any public or private food handling establishment; dwelling, educational institution, or medical institution; industrial building; business establishment; packing house; food-processing facility; prison; manufacturing facility; grain elevator; or any other structure or area, or immediately adjacent structure or area, to control pests. This category excludes any pesticide applications included in Subsection R68-7-7(13) Fumigation Pest Control and Subsection R68-7-7(15) Wood Destroying Organisms Pest Control. This category includes applicators applying pesticides on vertebrate pests in buildings and structures, and immediately adjacent to, or no further than three feet from, buildings and structures. If the label for a structural pesticide permits the use of the pesticide more than three feet from the structure, then the pesticide may be used beyond three feet from the structure, but may not exceed the maximum distance permitted by the label."
+> "This category includes applicators applying pesticides in, on, or around any public or private food handling establishment; dwelling, educational institution, or medical institution; industrial building; business establishment; packing house; food-processing facility; prison; manufacturing facility; grain elevator; or any other structure or area, or immediately adjacent structure or area, to control pests. This category excludes any pesticide applications included in Subsection R68-7-7(13) Fumigation Pest Control and Subsection R68-7-7(15) Wood Destroying Organisms Pest Control. This category includes applicators applying pesticides on vertebrate pests in buildings and structures, and immediately adjacent to, or no further than three feet from, buildings and structures. If the label for a structural pesticide permits the use of the pesticide more than three feet from the structure, then the pesticide may be used beyond three feet from the structure but may not exceed the maximum distance permitted by the label."
 
 The operative words for healthcare are **"medical institution"** — the rule does not use the word "hospital" in this category definition. Category 7 covers general structural pest management in healthcare facilities and, notably, **vertebrate pests within three feet of the structure**, with the three-foot limit extendable only as far as the product label permits. Beyond that distance, outdoor vertebrate work falls to a different category.
 
@@ -164,9 +164,9 @@ Common findings: pest management contracts that do not specify applicator creden
 
 ## Confidence Notes
 
-**HIGH confidence as of September 12, 2026.** The full text of R68-7 as rendered by the Utah Office of Administrative Rules is held in this reference's primary-source archive (`Utah_AdminCode_R68-7_PesticideControlRule_LastChange_2022-09-07.txt`, captured from adminrules.utah.gov on September 11, 2026). Every quotation on this page was read from that capture: R68-7-7(7), R68-7-11(10), R68-7-11(11), and R68-7-19(8).
+**HIGH confidence as of December 30, 2026.** R68-7 was amended effective December 22, 2026 (version 8450 on adminrules.utah.gov). Every quotation on this page was checked against that version on December 30, 2026: R68-7-7(7), R68-7-11(10), R68-7-11(11), and R68-7-19(8). The amendment reworded R68-7-19(8) ("No pesticides shall be applied" became "A person may not apply a pesticide") and removed two commas, in R68-7-7(7) and R68-7-11(10)(b); the quotations above now match the current text. The section numbers cited on this page did not change.
 
-Rule currency: Date of Last Change September 7, 2022; Notice of Continuation November 17, 2025. A 2022 rule that received a Notice of Continuation in 2025 is current, not stale — the continuation is Utah's five-year review confirming the rule remains in force.
+Rule currency: current version effective December 22, 2026. The version in force from September 7, 2022 to December 21, 2026 is superseded; quote only the current one.
 
 ## Related Killed Claims
 

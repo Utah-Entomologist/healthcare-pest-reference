@@ -6,7 +6,7 @@ last_verified: 2026-09-12
 seo_title: "Utah Admin. Code R432-100-38(1)(d): The Pest-Control Requirement for Utah-Licensed Hospitals (Amended June 5, 2026)"
 meta_description: "Utah's explicit hospital pest mandate is R432-100-38(1)(d), not R432-100-39: “The licensee shall ensure a pest-control program is conducted to ensure the hospital is free from any vermin or rodent.” Verbatim text, the correct section number, the June 5, 2026 amendment date, and what Utah surveyors actually look for."
 date_published: 2026-06-01
-source_url: "https://adminrules.utah.gov/public/rule/R432-100/Current%20Rules"
+source_url: "https://adminrules.utah.gov/Rule/1070/51/7635/R432-100"
 source_tier: 1
 source_confidence: "HIGH"
 paywalled: false
@@ -49,7 +49,7 @@ The amendment history, from official sources: the Utah State Bulletin of Decembe
 
 Utah Administrative Code R432-100, General Hospital Standards. Promulgated by the Utah Department of Health and Human Services, Health Care Facility Licensing. Authorizing law: Sections 26B-1-202, 26B-2-202, 26B-2-203. Section **R432-100-38, "Maintenance Services," subsection (1)(d)** contains the operative pest management provision for Utah-licensed hospitals. Date of last change: **June 5, 2026**. Notice of Continuation: August 22, 2025.
 
-Official copies exposed by the Utah Office of Administrative Rules portal API: [rule page](https://adminrules.utah.gov/public/rule/R432-100/Current%20Rules) · [PDF](https://adminrules.utah.gov/api/public/getfile/uac-pdf/e980e412-e31a-4b6c-8088-6f38343cb4e2.pdf/R432-100.pdf) · [HTML](https://adminrules.utah.gov/api/public/getHTML/uac-html/e980e412-e31a-4b6c-8088-6f38343cb4e2.html).
+Official copy: the [rule page](https://adminrules.utah.gov/Rule/1070/51/7635/R432-100) on the Utah Office of Administrative Rules site (version 7635, effective June 5, 2026).
 
 ## What It Says (Verbatim)
 
